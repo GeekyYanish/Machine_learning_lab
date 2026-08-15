@@ -1,0 +1,18 @@
+# Lab 10 — XOR with an MLP (Keras / PyTorch / TensorFlow low-level)
+#
+# IMPORTANT: requires Python 3.13. TensorFlow publishes no wheel for Python 3.14,
+# which is the system default on this machine. See README.md for setup.
+
+tensorflow==2.21.0
+torch==2.13.0
+keras==3.15.1
+
+numpy==2.5.2
+pandas==3.0.5
+matplotlib==3.11.1
+seaborn==0.13.2
+
+jupyter==1.1.1
+ipykernel==7.3.0
+notebook==7.6.2
+nbconvert==7.17.1

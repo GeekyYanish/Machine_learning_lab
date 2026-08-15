@@ -1,3 +1,5 @@
 Lab_03/misc/*
 lab_CIA/
 .ipynb_checkpoints/
+.venv/
+__pycache__/
